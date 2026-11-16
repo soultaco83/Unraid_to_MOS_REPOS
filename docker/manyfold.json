@@ -12,7 +12,7 @@
   "extra_parameters": null,
   "post_parameters": null,
   "cpu_set": null,
-  "web_ui_url": "http://[IP]:[PORT:3214]",
+  "web_ui_url": null,
   "readme_url": "https://github.com/linuxserver/docker-manyfold#readme",
   "icon": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/manyfold-logo.png",
   "project": "https://github.com/manyfold3d/manyfold/",
