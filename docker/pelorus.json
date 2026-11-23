@@ -15,9 +15,9 @@
   "web_ui_url": "https://[IP]:[PORT:3001]",
   "readme_url": "https://github.com/linuxserver/docker-pelorus#readme",
   "icon": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/pelorus-logo.png",
-  "project": "https://github.com/linuxserver/pelorus",
+  "project": "https://github.com/selkies-project/selkies",
   "support": "https://github.com/linuxserver/docker-pelorus/issues/new/choose",
-  "description": "Pelorus(https://github.com/linuxserver/pelorus) is an AI navigator for Selkies-powered Linux desktops. Pelorus runs a FastAPI server that gives an LLM agent (Ollama, OpenAI-compatible, or Gemini) control over mouse, keyboard, screenshot, and window management via the Pixelflux computer-use backend(https://github.com/linuxserver/pixelflux#computer-use-interface-wayland), a Linux accessibility tree (AT-SPI), and optional KWin D-Bus integration.",
+  "description": "Pelorus is the AI agent interface built into Selkies(https://github.com/selkies-project/selkies). It describes the desktop to an LLM as text, the windows the Selkies window manager places and the controls applications expose over the Linux accessibility tree (AT-SPI), and drives it with mouse, keyboard, window and screenshot actions from a chat. This image runs Pelorus on the Selkies desktop with a split pane web interface.",
   "donate": "https://www.linuxserver.io/donate",
   "requires": "This image is unprotected by default __**do not**__ expose it to the internet.\n        Please read https://github.com/linuxserver/docker-pelorus#security for more information.",
   "paths": [
@@ -35,10 +35,21 @@
   "ports": [
     {
       "name": "WebUI",
+      "host": "3000",
+      "container": "3000",
+      "protocol": "tcp",
+      "description": "Pelorus split pane GUI HTTP, must be proxied.",
+      "required": true,
+      "mask": false,
+      "display": "always",
+      "default": null
+    },
+    {
+      "name": "3001",
       "host": "3001",
       "container": "3001",
       "protocol": "tcp",
-      "description": "Pelorus split plane GUI HTTPS.",
+      "description": "Pelorus split pane GUI HTTPS.",
       "required": true,
       "mask": false,
       "display": "always",
