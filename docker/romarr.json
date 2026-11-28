@@ -51,6 +51,16 @@
       "required": true,
       "display": "always",
       "default": null
+    },
+    {
+      "name": "DAT folder",
+      "host": null,
+      "container": "/dats",
+      "mode": "ro",
+      "description": "Optional. A folder of No-Intro / Redump DATs (loose .dat/.xml or the ZIPs No-Intro distributes) for checksum verification. Set the DAT path variable below to /dats when you use it. DATs cost memory, roughly 3.5x their size on disk.",
+      "required": false,
+      "display": "advanced",
+      "default": null
     }
   ],
   "ports": [
@@ -248,6 +258,26 @@
       "default": null
     },
     {
+      "name": "UMASK",
+      "key": "UMASK",
+      "value": "002",
+      "description": "Permissions for files ROMarr creates: 002 makes them 0664 and folders 0775, so your library app's group can manage them. Existing downloads are never chmod'd.",
+      "required": false,
+      "mask": false,
+      "display": "advanced",
+      "default": null
+    },
+    {
+      "name": "DAT path",
+      "key": "DAT_PATH",
+      "value": null,
+      "description": "Leave empty, or /dats if you mapped the DAT folder above.",
+      "required": false,
+      "mask": false,
+      "display": "advanced",
+      "default": null
+    },
+    {
       "name": "TZ",
       "key": "TZ",
       "value": "Etc/UTC",
@@ -268,7 +298,16 @@
       "default": null
     }
   ],
-  "devices": [],
+  "devices": [
+    {
+      "name": "FUSE device (cloud mounts)",
+      "host": null,
+      "container": "/dev/fuse",
+      "description": "Optional. Only to mount a cloud folder as a library (Settings - Cloud &amp; File Hosts). Enter /dev/fuse here AND add --cap-add SYS_ADMIN to Extra Parameters. Backups, mirroring and imports do not need it.",
+      "required": false,
+      "display": "advanced"
+    }
+  ],
   "labels": [],
   "gpus": [],
   "author": "UnraidUser-7237142946"
