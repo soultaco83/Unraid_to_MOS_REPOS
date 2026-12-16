@@ -13,7 +13,7 @@
   "post_parameters": null,
   "cpu_set": null,
   "web_ui_url": "http://[IP]:[PORT:8000]",
-  "icon": "https://github.com/friendlyFriend4000/prometheus-immich-exporter/blob/master/unraid/immich-logo.png?raw=true",
+  "icon": "https://github.com/friendlyFriend4000/prometheus-immich-exporter/blob/master/unraid/immich-logo.png?raw=1",
   "project": "https://github.com/friendlyFriend4000/prometheus-immich-exporter",
   "support": "https://forums.unraid.net/topic/136486-support-friendlyfriend-application-dockers/",
   "description": "A simple prometheus exporter for immich to display its metrics in grafana",
