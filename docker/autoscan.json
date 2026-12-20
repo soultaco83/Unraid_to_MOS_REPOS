@@ -14,7 +14,7 @@
   "cpu_set": null,
   "web_ui_url": "http://[IP]:[PORT:3030]",
   "readme_url": "https://hotio.dev/containers/autoscan",
-  "icon": "https://hotio.dev/webhook-avatars/hotio.png",
+  "icon": "https://raw.githubusercontent.com/hotio/unraid-templates/master/images/shared-hotio-icon.png",
   "project": "https://hotio.dev/containers/autoscan",
   "support": "https://hotio.dev/discord",
   "description": "WireGuard VPN, Privoxy and Unbound built-in! This needs no description, you'll know if you need this.",

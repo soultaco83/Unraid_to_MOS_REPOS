@@ -14,7 +14,7 @@
   "cpu_set": null,
   "web_ui_url": "http://[IP]:[PORT:32400]/web",
   "readme_url": "https://hotio.dev/containers/plex",
-  "icon": "https://hotio.dev/webhook-avatars/plex.png",
+  "icon": "https://raw.githubusercontent.com/hotio/unraid-templates/master/images/plex-icon.png",
   "project": "https://hotio.dev/containers/plex",
   "support": "https://hotio.dev/discord",
   "description": "WireGuard VPN, Privoxy and Unbound built-in! It's Plex, do I really need to explain what it is?",

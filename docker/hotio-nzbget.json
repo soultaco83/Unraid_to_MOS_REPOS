@@ -14,7 +14,7 @@
   "cpu_set": null,
   "web_ui_url": "http://[IP]:[PORT:6789]",
   "readme_url": "https://hotio.dev/containers/nzbget",
-  "icon": "https://hotio.dev/webhook-avatars/nzbget.png",
+  "icon": "https://raw.githubusercontent.com/hotio/unraid-templates/master/images/nzbget-icon.png",
   "project": "https://hotio.dev/containers/nzbget",
   "support": "https://hotio.dev/discord",
   "description": "WireGuard VPN, Privoxy and Unbound built-in! This thing is great when it comes to downloading. Download all the usenet!",

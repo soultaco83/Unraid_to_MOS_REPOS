@@ -14,7 +14,7 @@
   "cpu_set": null,
   "web_ui_url": "http://[IP]:[PORT:5030]",
   "readme_url": "https://hotio.dev/containers/slskd",
-  "icon": "https://hotio.dev/webhook-avatars/slskd.png",
+  "icon": "https://raw.githubusercontent.com/hotio/unraid-templates/master/images/slskd-icon.png",
   "project": "https://hotio.dev/containers/slskd",
   "support": "https://hotio.dev/discord",
   "description": "WireGuard VPN, Privoxy and Unbound built-in! A modern client-server application for the Soulseek file sharing network.",
