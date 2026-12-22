@@ -88,6 +88,16 @@
   ],
   "variables": [
     {
+      "name": "SEALSKIN_SESSION_ISOLATION",
+      "key": "SEALSKIN_SESSION_ISOLATION",
+      "value": "false",
+      "description": "Serve sessions on the web app's own origin, `true` gives each session its own subdomain which needs wildcard DNS and a certificate.",
+      "required": true,
+      "mask": false,
+      "display": "always",
+      "default": null
+    },
+    {
       "name": "HOST_URL",
       "key": "HOST_URL",
       "value": "IP or subdomain.domain.com",

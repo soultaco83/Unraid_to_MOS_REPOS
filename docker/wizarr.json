@@ -16,7 +16,7 @@
   "web_ui_url": "http://[IP]:[PORT:5690]/",
   "icon": "https://github.com/wizarrrr/wizarr/raw/main/app/static/wizarr-logo.png",
   "project": "https://github.com/wizarrrr/wizarr",
-  "support": "https://discord.gg/h4N6hUJa",
+  "support": "https://discord.gg/UfQvvz7eXx",
   "description": "The official Wizarr Container. Wizarr is a automatic user invitation system for Plex. Create a unique link\n        and share it to a user and they will automatically be invited to your Plex Server!",
   "paths": [
     {
