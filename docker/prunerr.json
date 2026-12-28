@@ -65,6 +65,46 @@
       "default": null
     },
     {
+      "name": "Password",
+      "key": "PRUNERR_PASSWORD",
+      "value": null,
+      "description": "Optional. Asked for when you open Prunerr from outside your local network, and normally created in Settings. Set one here to choose it yourself or to reset a forgotten one (at least 8 characters).",
+      "required": false,
+      "mask": true,
+      "display": "advanced",
+      "default": null
+    },
+    {
+      "name": "Ask for the password",
+      "key": "PRUNERR_ASK_PASSWORD",
+      "value": null,
+      "description": "Optional. outside asks only people outside your network, everywhere asks every browser. Prunerr asks you the first time you open it and stays locked until then, so only set this to manage it here instead. It is then locked in Settings.",
+      "required": false,
+      "mask": false,
+      "display": "advanced",
+      "default": null
+    },
+    {
+      "name": "Local networks",
+      "key": "PRUNERR_LOCAL_NETWORKS",
+      "value": null,
+      "description": "Optional. Networks that don't need the password, separated by commas, e.g. 192.168.1.0/24. Use private,tailscale for your own network plus Tailscale or Headscale. Leave empty to manage them in Settings, where the default is all private networks.",
+      "required": false,
+      "mask": false,
+      "display": "advanced",
+      "default": null
+    },
+    {
+      "name": "Turn off sign-in",
+      "key": "AUTH_DISABLED",
+      "value": null,
+      "description": "Set to true only if a reverse proxy in front of Prunerr already handles login. Anyone who can reach the port directly then has full control of Prunerr. Leave empty to keep sign-in on.",
+      "required": false,
+      "mask": false,
+      "display": "advanced",
+      "default": null
+    },
+    {
       "name": "Allow self-signed certificates",
       "key": "NODE_TLS_REJECT_UNAUTHORIZED",
       "value": null,
