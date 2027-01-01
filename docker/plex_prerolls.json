@@ -16,7 +16,7 @@
   "post_parameters": null,
   "cpu_set": null,
   "web_ui_url": null,
-  "icon": "https://raw.githubusercontent.com/nwithan8/plex-prerolls/main/documentation/images/logo.png",
+  "icon": null,
   "project": "https://github.com/nwithan8/plex-prerolls",
   "support": "https://github.com/nwithan8/plex-prerolls/issues",
   "description": "Plex Prerolls is a tool to automate preroll scheduling for a Plex Media Server.",

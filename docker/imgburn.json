@@ -18,7 +18,7 @@
   "post_parameters": null,
   "cpu_set": null,
   "web_ui_url": "http://[IP]:[PORT:5800]/",
-  "icon": "https://upload.wikimedia.org/wikipedia/en/f/fc/ImgBurn_logo.png",
+  "icon": "https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/images/imgburn-icon.png",
   "project": "https://github.com/JWolvers/imgburn-wine-container",
   "support": "https://github.com/JWolvers/imgburn-wine-container/issues",
   "description": "This Docker container runs ImgBurn client via WINE, so that you can back up your optical disks with the separation and portability capabilities of Docker on Linux.\r\nIt runs Imgburn and starts a virtual X server and a VNC server with Web GUI, so that you can interact with it.\r\n\r\nThis container needs additional installation steps after running the docker, which can be found here: https://github.com/JWolvers/imgburn-wine-container/?tab=readme-ov-file#installation",

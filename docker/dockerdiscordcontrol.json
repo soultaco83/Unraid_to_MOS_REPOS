@@ -13,7 +13,7 @@
   "post_parameters": null,
   "cpu_set": null,
   "web_ui_url": "http://[IP]:[PORT:9374]",
-  "icon": "https://ddc.bot/favicon.png",
+  "icon": "https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/images/dockerdiscordcontrol-icon.png",
   "project": "https://ddc.bot",
   "support": "https://github.com/DockerDiscordControl/DockerDiscordControl/issues",
   "description": "Control your Docker containers directly from Discord![br][br]\nInteractive Discord bot with buttons to start, stop, restart, and monitor containers. Includes a web dashboard for configuration, task scheduling, auto-actions, and channel translation (DeepL/Google/Microsoft). Available in 40 languages.[br][br]\nAlpine-based image, less than 200 MB RAM.[br][br]\n[b]Setup:[/b] Access the Web UI at http://[YOUR-IP]:9374 and log in with username \"admin\", password \"setup\".[br]\nHomepage: https://ddc.bot",

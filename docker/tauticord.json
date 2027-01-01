@@ -16,7 +16,7 @@
   "post_parameters": null,
   "cpu_set": null,
   "web_ui_url": null,
-  "icon": "https://raw.githubusercontent.com/nwithan8/tauticord/master/documentation/images/icon.png",
+  "icon": null,
   "project": "https://github.com/nwithan8/tauticord",
   "support": "https://github.com/nwithan8/tauticord/issues",
   "description": "Tauticord is a Discord bot that displays live data from Tautulli, including stream summaries, bandwidth and library statistics.",

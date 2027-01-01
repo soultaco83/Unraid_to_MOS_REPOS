@@ -14,7 +14,7 @@
   "post_parameters": null,
   "cpu_set": null,
   "web_ui_url": null,
-  "icon": "https://relay.zonefoundry.dev/icon-512.png",
+  "icon": "https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/images/zf-bridge-unraid-icon.png",
   "project": "https://relay.zonefoundry.dev",
   "support": "https://relay.zonefoundry.dev",
   "description": "ZoneFoundry Bridge — connects your Sonos system to ZoneFoundry's iOS app, voice assistant, and IM bots (Telegram, WeChat, QQ) via the cloud relay.\r\n\r\nFirst launch: pair with a one-time code from your iOS app, container persists credentials in /app/data and reuses on restart.\r\n\r\n1-tap updates: the iOS app's Bridges screen surfaces \"升级\" / \"Apply Update\" when a new bridge image is published — tap once and the bridge pulls the new image via the mounted docker socket and restarts itself. No SSH or Container Manager interaction needed.\r\n\r\nHost network mode is required so the bridge can SSDP-discover Sonos speakers on your LAN. Container runs as non-root user (UID 10001) with --cap-drop ALL — make sure the host data path is chowned 10001:10001. The docker socket mount and --group-add 281 (Unraid's docker group GID) grant the bridge permission to pull new images for self-update; remove them if you prefer manual updates only.",

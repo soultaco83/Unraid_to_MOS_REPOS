@@ -14,7 +14,7 @@
   "post_parameters": null,
   "cpu_set": null,
   "web_ui_url": null,
-  "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQasFPd0QKbbYpPvuUG0EXhoVFF-Kw2XcdqDg&amp;s",
+  "icon": "https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/images/ddns-ipv64-icon.png",
   "project": "https://github.com/alcapone1933/docker-ddns-ipv64",
   "support": null,
   "description": "This Docker container is a DDNS updater for Free DynDNS - ipv64.net.\r\n\r\nIf the ipv4 address at the site is changed, the new ipv4 address is sent to ipv64.net as an A-Record.",

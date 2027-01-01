@@ -14,7 +14,7 @@
   "post_parameters": null,
   "cpu_set": null,
   "web_ui_url": null,
-  "icon": "https://cdn.icon-icons.com/icons2/1381/PNG/512/seafile_93931.png",
+  "icon": "https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/images/seafile-notification-server-icon.png",
   "project": "https://github.com/selfhosters/unRAID-CA-templates",
   "support": "https://forums.unraid.net/topic/87798-support-selfhostersnets-template-repository/",
   "description": "Notification Server for Seafile \r\n\t\r\n\tYou must modify the file `seafile.conf` with the correct values of the notification server: https://manual.seafile.com/latest/config/seafile-conf/#notification-server-configuration\n\t\r\n\tIs recommendend the use of a docker network for all the neccesary containers needed for Seafile: \r\n\t1. Seafile Server Container \r\n\t2. Database Container \r\n\t3. Seafile Notification Server \r\n\t# This specific setup increase the security of the seafile instance as the admin just need to forward 2 ports to the host: the WebGUI for the Seafile Server and the Notification Server port.",

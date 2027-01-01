@@ -13,7 +13,7 @@
   "post_parameters": null,
   "cpu_set": null,
   "web_ui_url": "http://[IP]:[PORT:5454]/",
-  "icon": "https://notifiarr.com/images/logo/notifiarr.png",
+  "icon": "https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/images/notifiarr-icon.png",
   "project": "https://github.com/Notifiarr/notifiarr",
   "support": "https://golift.io/discord/",
   "description": "Official Notifiarr Client \r\nThis application provides the gateway for media requests to your starr application. https://Notifiarr.com \r\n\r\nUpdate application configuration in the WebUI after install. Default port is 5454. \r\nVariables defined in unRAID config override config file settings. \r\nMust be privileged to report system drive details (for snapshot notifications). \r\nMount additional paths anywhere to report drive space usage.",

@@ -14,7 +14,7 @@
   "post_parameters": null,
   "cpu_set": null,
   "web_ui_url": "http://[IP]:[PORT:5656]/",
-  "icon": "https://unpackerr.zip/img/logo.png",
+  "icon": "https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/images/unpackerr-icon.png",
   "project": "https://github.com/Unpackerr/unpackerr",
   "support": "https://unpackerr.zip",
   "description": "Unpackerr extracts completed downloads for Sonarr, Radarr, Lidarr, Readarr, and folder watches. \r\n\r\nAfter install, open the WebUI and add your Starr apps there. \r\nDo not put URLs or API keys in environment variables unless you want those fields locked. \r\n\r\nMount Downloads Location with the same container path your Starr apps use (/data or /downloads). \r\nAppdata /config holds unpackerr.conf. Extra Parameters --user 99:100 must match Sonarr/Radarr. \r\nThe golift image does not use PUID/PGID. Docs: https://unpackerr.zip/docs/install/unraid",

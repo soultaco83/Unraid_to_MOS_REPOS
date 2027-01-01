@@ -13,7 +13,7 @@
   "post_parameters": null,
   "cpu_set": null,
   "web_ui_url": null,
-  "icon": "https://images.ctfassets.net/rro4wewtydcy/2lziJeBTxOCee5n43qBXiz/a03b3387644a3ea67c1a759da2244120/tado_logo_app_icon.webp",
+  "icon": "https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/images/tado-assistant-icon.webp",
   "project": "https://github.com/BrainicHQ/tado-assistant",
   "support": "https://github.com/BrainicHQ/tado-assistant/issues",
   "description": "Tado Assistant: Your User-Friendly, Free Tado Auto-Assist Alternative",
