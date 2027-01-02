@@ -1,0 +1,193 @@
+{
+  "name": "emuserver (linuxserver)",
+  "repo": "lscr.io/linuxserver/emuserver",
+  "category": [
+    "Misc"
+  ],
+  "registry": "https://github.com/orgs/linuxserver/packages/container/package/emuserver",
+  "network": "bridge",
+  "custom_ip": null,
+  "default_shell": "bash",
+  "privileged": false,
+  "extra_parameters": null,
+  "post_parameters": null,
+  "cpu_set": null,
+  "web_ui_url": "https://[IP]:[PORT:8443]",
+  "readme_url": "https://github.com/linuxserver/docker-emuserver#readme",
+  "icon": "https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/emuserver-logo.png",
+  "project": "https://emuforge.org/server/",
+  "support": "https://github.com/linuxserver/docker-emuserver/issues/new/choose",
+  "description": "Emuserver(https://emuforge.org/server/) is a self-hosted home for your own game library. It displays your games with artwork and metadata in any modern web browser, plays them directly in the browser, streams them from the server with hardware-accelerated video encoding and co-op rooms, streams discs to web and native clients, and syncs saves across devices alongside the native emuforge(https://emuforge.org/) app.",
+  "donate": "https://www.linuxserver.io/donate",
+  "paths": [
+    {
+      "name": "Appdata",
+      "host": null,
+      "container": "/config",
+      "mode": "rw",
+      "description": "Persistent storage for settings, users, saves, metadata, SSL certificates, and downloaded cores.",
+      "required": true,
+      "display": "advanced",
+      "default": null
+    },
+    {
+      "name": "/roms",
+      "host": null,
+      "container": "/roms",
+      "mode": "ro",
+      "description": "Your game library organized by system folder (read-only).",
+      "required": true,
+      "display": "always",
+      "default": null
+    }
+  ],
+  "ports": [
+    {
+      "name": "WebUI",
+      "host": "8443",
+      "container": "8443",
+      "protocol": "tcp",
+      "description": "Web interface and app connection over HTTPS.",
+      "required": true,
+      "mask": false,
+      "display": "always",
+      "default": null
+    },
+    {
+      "name": "8443",
+      "host": "8443",
+      "container": "8443",
+      "protocol": "udp",
+      "description": "Optional QUIC/HTTP/3 UDP port for WebTransport streaming when `EMUSERVER_WEBTRANSPORT=true`.",
+      "required": false,
+      "mask": false,
+      "display": "always",
+      "default": null
+    }
+  ],
+  "variables": [
+    {
+      "name": "EMUSERVER_PUBLIC_URL",
+      "key": "EMUSERVER_PUBLIC_URL",
+      "value": null,
+      "description": "Public URL used for device keys, QR codes, and invite links, for example `https://games.example.com`.",
+      "required": false,
+      "mask": false,
+      "display": "always",
+      "default": null
+    },
+    {
+      "name": "EMUSERVER_WEBTRANSPORT",
+      "key": "EMUSERVER_WEBTRANSPORT",
+      "value": "false",
+      "description": "Set to `true` to enable QUIC/HTTP/3 WebTransport UDP streaming on port `8443/udp`.",
+      "required": false,
+      "mask": false,
+      "display": "always",
+      "default": null
+    },
+    {
+      "name": "CLOUDFLARED_TOKEN",
+      "key": "CLOUDFLARED_TOKEN",
+      "value": null,
+      "description": "Token of a Cloudflare Tunnel to serve the web app through.",
+      "required": false,
+      "mask": true,
+      "display": "always",
+      "default": null
+    },
+    {
+      "name": "TAILSCALE_AUTHKEY",
+      "key": "TAILSCALE_AUTHKEY",
+      "value": null,
+      "description": "Auth key to join a tailnet with, only needed on the first start.",
+      "required": false,
+      "mask": true,
+      "display": "always",
+      "default": null
+    },
+    {
+      "name": "TAILSCALE_HOSTNAME",
+      "key": "TAILSCALE_HOSTNAME",
+      "value": "emuserver",
+      "description": "Name of this server on the tailnet.",
+      "required": false,
+      "mask": false,
+      "display": "always",
+      "default": null
+    },
+    {
+      "name": "TAILSCALE_FUNNEL",
+      "key": "TAILSCALE_FUNNEL",
+      "value": "false",
+      "description": "Set to `true` to serve the web app to the internet instead of the tailnet alone.",
+      "required": false,
+      "mask": false,
+      "display": "always",
+      "default": null
+    },
+    {
+      "name": "TAILSCALE_ENABLED",
+      "key": "TAILSCALE_ENABLED",
+      "value": null,
+      "description": "Set to `false` to keep Tailscale off after a login, or `true` to log in interactively.",
+      "required": false,
+      "mask": false,
+      "display": "always",
+      "default": null
+    },
+    {
+      "name": "TAILSCALE_USERSPACE",
+      "key": "TAILSCALE_USERSPACE",
+      "value": "true",
+      "description": "Set to `false` to use kernel networking, which needs `--device=/dev/net/tun` and `--cap-add=NET_ADMIN`.",
+      "required": false,
+      "mask": false,
+      "display": "always",
+      "default": null
+    },
+    {
+      "name": "PUID",
+      "key": "PUID",
+      "value": "500",
+      "description": "Container Variable: PUID",
+      "required": true,
+      "mask": false,
+      "display": "advanced",
+      "default": null
+    },
+    {
+      "name": "PGID",
+      "key": "PGID",
+      "value": "500",
+      "description": "Container Variable: PGID",
+      "required": true,
+      "mask": false,
+      "display": "advanced",
+      "default": null
+    },
+    {
+      "name": "UMASK",
+      "key": "UMASK",
+      "value": "022",
+      "description": "Container Variable: UMASK",
+      "required": false,
+      "mask": false,
+      "display": "advanced",
+      "default": null
+    }
+  ],
+  "devices": [
+    {
+      "name": "/dev/dri",
+      "host": "/dev/dri",
+      "container": "/dev/dri",
+      "description": "Intel or AMD GPU render devices for hardware-accelerated game streaming.",
+      "required": false,
+      "display": "always"
+    }
+  ],
+  "labels": [],
+  "gpus": [],
+  "author": "linuxserver"
+}
